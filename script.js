@@ -38,7 +38,7 @@ function readCounters() {
 let counters = readCounters();
 
 const sounds = {
-  increment: new Audio("sounds/плюс_значение.mp3"),
+  increment: new Audio("sounds/%D0%BF%D0%BB%D1%8E%D1%81_%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5.mp3"),
   decrement: new Audio("sounds/death.mp3"),
   reset: new Audio("sounds/Omae-wa-mou-shindeiru-zvuk.mp3"),
 };
