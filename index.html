@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Счётчики обращений и открытых задач команды." />
+    <title>Счётчики команды</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="./">Команда</a>
+            <nav class="site-nav" aria-label="Страницы сотрудников">
+                <a href="?person=vanya" data-person="vanya">Ваня</a>
+                <a href="?person=maksim" data-person="maksim">Максим</a>
+                <a href="?person=kirill" data-person="kirill">Кирилл</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <p class="eyebrow">Рабочая панель</p>
+        <h1>Счётчики: <span data-person-name>Ваня</span></h1>
+        <p class="intro">Нажмите на счётчик, чтобы увеличить значение. Каждый сотрудник видит и хранит свои значения
+            отдельно в этом браузере.</p>
+
+        <section class="counter-list" aria-label="Счётчики">
+            <article class="counter-card" data-counter="requests">
+                <div class="counter-info">
+                    <h2>Счётчик обращений</h2>
+                    <p>Всего обращений</p>
+                    <output class="counter-value" aria-live="polite">0</output>
+                </div>
+                <div class="counter-actions">
+                    <button class="button button-primary increment" type="button">+ Добавить</button>
+                    <button class="button button-secondary decrement" type="button"
+                        aria-label="Уменьшить количество обращений">− Убавить</button>
+                    <button class="button button-reset reset" type="button">Очистить</button>
+                </div>
+            </article>
+
+            <article class="counter-card" data-counter="tasks">
+                <div class="counter-info">
+                    <h2>Счётчик открытых задач</h2>
+                    <p>Всего открытых задач</p>
+                    <output class="counter-value" aria-live="polite">0</output>
+                </div>
+                <div class="counter-actions">
+                    <button class="button button-primary increment" type="button">+ Добавить</button>
+                    <button class="button button-secondary decrement" type="button"
+                        aria-label="Уменьшить количество открытых задач">− Убавить</button>
+                    <button class="button button-reset reset" type="button">Очистить</button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">Данные сохраняются в этом браузере.</div>
+    </footer>
+</body>
+
+</html>
